@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "yahoo": {
+    "quoteBase": "https://query1.finance.yahoo.com/v7/finance/quote",
+    "chartBase": "https://query1.finance.yahoo.com/v8/finance/chart",
+    "crumbURL": "https://query1.finance.yahoo.com/v1/test/getcrumb",
+    "consentURL": "https://fc.yahoo.com",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "extraHeaders": {}
+  },
+  "status": {
+    "degraded": false,
+    "killSwitch": false,
+    "message": null
+  },
+  "minSupportedBuild": null
+}
